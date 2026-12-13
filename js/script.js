@@ -650,7 +650,7 @@ function downloadReceipt() {
     
     // Create receipt text
     let receiptText = `
-================== Sumit Stationary ==================
+================== Abhinash Stationary ==================
                     ORDER RECEIPT
 ==========================================================
 
@@ -702,12 +702,12 @@ Payment Method: ${
 Estimated Delivery: ${getEstimatedDeliveryDate()}
 
 ---------- CONTACT INFORMATION ----------
-Name : Sumit Kumar
-Email: ksumit55245@gmail.com
-Phone: 6202386340
-Address: S/O Sanjit Tanti, Gram Taufir Gadhiya, Post Gadhiya, Thana Chautham, Ghorhia, PO: Garhiya, District Khagaria, Bihar - 851214
+Name : Abhinash Kumar
+Email: sauravchauhanjsr07@gmail.com
+Phone: +91 7061607035
+Address: S/O: Binod Kumar Sahu, 86/2/4, 3, Shahid Aidan, Bagbera Colony, Bagbera, PO: Tatanagar, DIST: East Singhbhum, Jharkhand - 831002
 
-Thank you for shopping with Sumit Stationary!
+Thank you for shopping with Abhinash Stationary!
 ==========================================================
 `;
 

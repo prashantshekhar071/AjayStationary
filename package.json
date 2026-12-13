@@ -1,7 +1,7 @@
 {
-  "name": "sumit-stationary",
+  "name": "abhinash-stationary",
   "version": "1.0.0",
-  "description": "Premium Online Stationery Shop - Sumit Stationary",
+  "description": "Premium Online Stationery Shop - Abhinash Stationary",
   "main": "index.html",
   "scripts": {
     "start": "echo 'Open index.html in your browser'",
@@ -12,7 +12,7 @@
     "online-shop",
     "ecommerce"
   ],
-  "author": "Sumit Kumar",
+  "author": "Abhinash Kumar",
   "license": "MIT",
   "repository": {
     "type": "git",
